@@ -3,39 +3,42 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Polillo: Chronologe, a time tracker for iPhone and iPad, and Rosary, a companion for praying the Rosary.">
     <title>Polillo</title>
-    <link rel="icon" type="image/x-icon" href="/img/favicon.png">
-    <style>
-      html, body {
-        height: 100%;
-        margin: 0;
-      }
-
-      body {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background: #0b0b0c;
-        color: #f5f5f5;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      }
-
-      main {
-        text-align: center;
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(2.5rem, 8vw, 5rem);
-        font-weight: 600;
-        letter-spacing: -0.02em;
-      }
-    </style>
+    <link rel="icon" type="image/png" href="/img/favicon.png">
+    <link rel="stylesheet" href="/style.css">
   </head>
   <body>
     <main>
       <h1>Polillo</h1>
+      <div class="bar" aria-hidden="true"></div>
+
+      <ul class="apps">
+        <li>
+          <a class="card chronologe" href="https://chronologe.app">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="/img/chronologe-dark.svg">
+              <img src="/img/chronologe-light.svg" alt="" width="72" height="72">
+            </picture>
+            <div>
+              <h2>Chronologe</h2>
+              <p>A time tracker for iPhone and iPad. See the exact distance to and from the moments that matter to you. Coming soon to the App Store.</p>
+              <p class="host">chronologe.app</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card rosary" href="https://rosary.polillo.com">
+            <img src="/img/rosary.png" alt="" width="72" height="72">
+            <div>
+              <h2>Rosary</h2>
+              <p>A companion for praying the Rosary: the day’s mysteries, classic paintings, Scripture, and prayers.</p>
+              <p class="host">rosary.polillo.com</p>
+            </div>
+          </a>
+        </li>
+      </ul>
     </main>
   </body>
 </html>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+  <defs>
+    <clipPath id="icon-clip">
+      <rect x="0" y="0" width="1024" height="1024" rx="236" ry="236"/>
+    </clipPath>
+  </defs>
+
+  <!-- ── Background — parchment cream ── -->
+  <rect x="0" y="0" width="1024" height="1024" rx="236" ry="236" fill="#E8C87A"/>
+
+  <!-- ── Calendar header strip — burnt orange ── -->
+  <rect x="0" y="0" width="1024" height="280" fill="#C9440A" clip-path="url(#icon-clip)"/>
+  <rect x="0" y="0" width="1024" height="160" rx="236" fill="#C9440A" clip-path="url(#icon-clip)"/>
+
+  <!-- Binding knobs -->
+  <circle cx="256" cy="100" r="40" fill="#E8C87A"/>
+  <circle cx="512" cy="100" r="40" fill="#E8C87A"/>
+  <circle cx="768" cy="100" r="40" fill="#E8C87A"/>
+
+
+
+  <!-- ── Clock face — golden amber ── -->
+  <circle cx="512" cy="640" r="320" fill="#D4A843"/>
+
+  <!-- Clock face inner ring -->
+  <circle cx="512" cy="640" r="290"
+          fill="none" stroke="#C9440A" stroke-width="6" opacity="0.40"/>
+
+  <!-- 4 tick marks only — 12, 3, 6, 9 -->
+  <!-- h=12 — top -->
+  <line x1="512" y1="324" x2="512" y2="374" stroke="#5C2A04" stroke-width="18" stroke-linecap="round"/>
+  <!-- h=3 — right -->
+  <line x1="836" y1="640" x2="786" y2="640" stroke="#5C2A04" stroke-width="18" stroke-linecap="round"/>
+  <!-- h=6 — bottom -->
+  <line x1="512" y1="956" x2="512" y2="906" stroke="#5C2A04" stroke-width="18" stroke-linecap="round"/>
+  <!-- h=9 — left -->
+  <line x1="188" y1="640" x2="238" y2="640" stroke="#5C2A04" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- ── Clock hands — 11:06 ── -->
+  <!-- Hour hand — 306° (10:12) -->
+  <line x1="561" y1="675" x2="350" y2="522"
+        stroke="#5C2A04" stroke-width="26" stroke-linecap="round"/>
+  <!-- Minute hand — 72° (12 min) -->
+  <line x1="455" y1="659" x2="769" y2="557"
+        stroke="#5C2A04" stroke-width="18" stroke-linecap="round"/>
+  <!-- Second hand — 210° (35 sec) -->
+  <line x1="547" y1="579" x2="372" y2="882"
+        stroke="#C9440A" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Centre pivot -->
+  <circle cx="512" cy="640" r="24" fill="#5C2A04"/>
+  <circle cx="512" cy="640" r="10" fill="#E8C87A"/>
+
+</svg>
